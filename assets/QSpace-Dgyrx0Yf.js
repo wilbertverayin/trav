@@ -1,1 +1,0 @@
-import{jr as e,sr as t}from"./index-CI5sOaCX.js";var n=t({name:`QSpace`,setup(){let t=e(`div`,{class:`q-space`});return()=>t}});export{n as t};
