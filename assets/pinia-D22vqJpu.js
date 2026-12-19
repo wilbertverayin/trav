@@ -1,0 +1,1 @@
+import{Ln as e,Nn as t}from"./index-CI5sOaCX.js";var n=e(({app:e})=>{e.use(t())});export{n as default};

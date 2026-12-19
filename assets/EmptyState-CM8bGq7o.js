@@ -1,0 +1,1 @@
+import{Cr as e,Er as t,Gr as n,Jr as r,Or as i,br as a,fi as o,ht as s}from"./index-CI5sOaCX.js";var c={class:`empty`},l=i({__name:`EmptyState`,props:{text:{},icon:{default:`inbox`}},setup(i){return(l,u)=>(n(),e(`div`,c,[t(s,{name:i.icon,size:`40px`},null,8,[`name`]),a(`p`,null,o(i.text),1),r(l.$slots,`default`)]))}});export{l as t};

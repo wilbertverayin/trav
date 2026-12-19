@@ -1,1 +1,0 @@
-import{Ar as e,or as t}from"./index-BQoHPaCU.js";var n=t({name:`QSpace`,setup(){let t=e(`div`,{class:`q-space`});return()=>t}});export{n as t};
