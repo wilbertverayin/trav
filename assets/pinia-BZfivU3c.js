@@ -1,1 +1,0 @@
-import{Bn as e,In as t}from"./index-PgF7B6TL.js";var n=e(({app:e})=>{e.use(t())});export{n as default};
