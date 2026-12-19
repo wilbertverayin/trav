@@ -1,1 +1,0 @@
-import{Ln as e,Vn as t}from"./index-_uB5JeT_.js";var n=t(({app:t})=>{t.use(e())});export{n as default};

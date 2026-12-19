@@ -1,1 +1,0 @@
-import{Er as e,Mr as t,Pr as n,Zr as r,ei as i,ht as a,kr as o,yi as s}from"./index-_uB5JeT_.js";var c={class:`empty`},l=n({__name:`EmptyState`,props:{text:{},icon:{default:`inbox`}},setup(n){return(l,u)=>(r(),o(`div`,c,[t(a,{name:n.icon,size:`40px`},null,8,[`name`]),e(`p`,null,s(n.text),1),i(l.$slots,`default`)]))}});export{l as t};

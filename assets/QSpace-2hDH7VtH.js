@@ -1,1 +1,0 @@
-import{Lr as e,pr as t}from"./index-_uB5JeT_.js";var n=t({name:`QSpace`,setup(){let t=e(`div`,{class:`q-space`});return()=>t}});export{n as t};
