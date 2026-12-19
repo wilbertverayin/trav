@@ -1,0 +1,1 @@
+import{Bn as e,Ct as t,Nn as n,zt as r}from"./index-D7IrktLH.js";import{t as i}from"./travellers-D3wyaNFa.js";var a=e(async()=>{let e=t();e.setTheme(e.theme),e.watchOnline(),await n.open(),await r().load(),await i().load(),navigator.storage?.persist&&(e.persisted=await navigator.storage.persisted()||await navigator.storage.persist())});export{a as default};
