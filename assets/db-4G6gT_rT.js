@@ -1,1 +1,0 @@
-import{Ct as e,Rn as t,jn as n,zt as r}from"./index-DOt6MixM.js";import{t as i}from"./travellers-CSrQUOxG.js";var a=t(async()=>{let t=e();t.setTheme(t.theme),t.watchOnline(),await n.open(),await r().load(),await i().load(),navigator.storage?.persist&&(t.persisted=await navigator.storage.persisted()||await navigator.storage.persist())});export{a as default};

@@ -1,1 +1,0 @@
-import{Mr as e,cr as t}from"./index-DOt6MixM.js";var n=t({name:`QSpace`,setup(){let t=e(`div`,{class:`q-space`});return()=>t}});export{n as t};
