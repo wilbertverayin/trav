@@ -1,1 +1,0 @@
-import{Ar as e,Dr as t,Fr as n,Nr as r,Qr as i,bi as a,ht as o,ti as s}from"./index-D3kW4V76.js";var c={class:`empty`},l=n({__name:`EmptyState`,props:{text:{},icon:{default:`inbox`}},setup(n){return(l,u)=>(i(),e(`div`,c,[r(o,{name:n.icon,size:`40px`},null,8,[`name`]),t(`p`,null,a(n.text),1),s(l.$slots,`default`)]))}});export{l as t};
