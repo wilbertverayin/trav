@@ -1,0 +1,1 @@
+import{At as e,In as t,Zr as n,kt as r}from"./index-BQoHPaCU.js";var i=t(()=>{let t=e(),i=r();n(()=>i.bundle?.trip.id,e=>{e&&t.refresh()}),window.addEventListener(`online`,()=>void t.refresh())});export{i as default};

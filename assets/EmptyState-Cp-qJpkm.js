@@ -1,0 +1,1 @@
+import{Dr as e,Sr as t,Tr as n,Wr as r,di as i,ht as a,qr as o,yr as s}from"./index-BQoHPaCU.js";var c={class:`empty`},l=e({__name:`EmptyState`,props:{text:{},icon:{default:`inbox`}},setup(e){return(l,u)=>(r(),t(`div`,c,[n(a,{name:e.icon,size:`40px`},null,8,[`name`]),s(`p`,null,i(e.text),1),o(l.$slots,`default`)]))}});export{l as t};
