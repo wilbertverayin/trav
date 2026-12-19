@@ -1,1 +1,0 @@
-import{Pn as e,Rn as t}from"./index-C5P1LBFO.js";var n=t(({app:t})=>{t.use(e())});export{n as default};
