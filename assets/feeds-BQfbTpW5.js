@@ -1,0 +1,1 @@
+import{$r as e,At as t,Rn as n,kt as r}from"./index-DOt6MixM.js";var i=n(()=>{let n=t(),i=r();e(()=>i.bundle?.trip.id,e=>{e&&n.refresh()}),window.addEventListener(`online`,()=>void n.refresh())});export{i as default};
