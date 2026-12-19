@@ -1,1 +1,0 @@
-import{jn as e}from"./index-Du4_UYoJ.js";var t=e=>e?.place?.timezone||`UTC`;function n(n,r){if(!n.length)return-1;let i=n.findIndex(n=>e(t(n),r)===n.day.date);return i>=0?i:e(t(n[0]),r)<n[0].day.date?0:n.length-1}export{n as t};

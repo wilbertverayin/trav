@@ -1,0 +1,1 @@
+import{Ar as e,Dr as t,Mr as n,Qr as r,Yr as i,_i as a,ht as o,wr as s}from"./index-Cmn1B4p1.js";var c={class:`empty`},l=n({__name:`EmptyState`,props:{text:{},icon:{default:`inbox`}},setup(n){return(l,u)=>(i(),t(`div`,c,[e(o,{name:n.icon,size:`40px`},null,8,[`name`]),s(`p`,null,a(n.text),1),r(l.$slots,`default`)]))}});export{l as t};

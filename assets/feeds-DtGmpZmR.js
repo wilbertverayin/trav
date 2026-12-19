@@ -1,1 +1,0 @@
-import{At as e,Vn as t,kt as n,ni as r}from"./index-Du4_UYoJ.js";var i=t(()=>{let t=e(),i=n();r(()=>i.bundle?.trip.id,e=>{e&&t.refresh()}),window.addEventListener(`online`,()=>void t.refresh())});export{i as default};
