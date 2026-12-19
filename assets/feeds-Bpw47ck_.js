@@ -1,1 +1,0 @@
-import{At as e,Bn as t,kt as n,ti as r}from"./index-D7IrktLH.js";var i=t(()=>{let t=e(),i=n();r(()=>i.bundle?.trip.id,e=>{e&&t.refresh()}),window.addEventListener(`online`,()=>void t.refresh())});export{i as default};
