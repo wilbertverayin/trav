@@ -1,0 +1,1 @@
+import{$r as e,Ir as t,Or as n,Pr as r,ht as i,jr as a,ni as o,xi as s}from"./index-MFqfHN1k.js";var c={class:`empty`},l=t({__name:`EmptyState`,props:{text:{},icon:{default:`inbox`}},setup(t){return(l,u)=>(e(),a(`div`,c,[r(i,{name:t.icon,size:`40px`},null,8,[`name`]),n(`p`,null,s(t.text),1),o(l.$slots,`default`)]))}});export{l as t};

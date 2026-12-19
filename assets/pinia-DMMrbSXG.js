@@ -1,0 +1,1 @@
+import{Hn as e,Rn as t}from"./index-MFqfHN1k.js";var n=e(({app:e})=>{e.use(t())});export{n as default};

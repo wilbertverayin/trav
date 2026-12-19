@@ -1,1 +1,0 @@
-import{mr as e,zr as t}from"./index-Cmtv5XMb.js";var n=e({name:`QSpace`,setup(){let e=t(`div`,{class:`q-space`});return()=>e}});export{n as t};
